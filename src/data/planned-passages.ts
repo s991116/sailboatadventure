@@ -145,13 +145,7 @@ export const plannedPassages: PlannedPassage[] = [
 		toCoordinates: [-4.225, 57.478],
 		via: [{ name: 'Stavanger', coordinates: [5.733, 58.97] }],
 		color: '#b8843a',
-		guestSignup: {
-			status: 'open',
-			tripId: 'kristiansand-inverness',
-			label: tx('Kristiansand → Inverness', 'Kristiansand → Inverness'),
-			startDate: '2027-05-01',
-			endDate: '2027-05-29',
-		},
+		guestSignup: { status: 'fully-booked' },
 	},
 	{
 		number: 3,
