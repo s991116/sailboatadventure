@@ -41,13 +41,17 @@ jobs:
       - name: Trust one.com host key
         run: |
           mkdir -p ~/.ssh
-          ssh-keyscan -H accessproxy.webpod13-cph3.one.com >> ~/.ssh/known_hosts
+          # one.com publishes IPv6, which GitHub-hosted runners often cannot route.
+          # ssh-keyscan then hits its 5s timeout and exits 1. Stay on IPv4.
+          printf '%s\n' 'Host accessproxy.webpod13-cph3.one.com' '  AddressFamily inet' >> ~/.ssh/config
+          ssh-keyscan -4 -T 20 -H accessproxy.webpod13-cph3.one.com >> ~/.ssh/known_hosts
 
       - name: Deploy (rsync)
         env:
           ONECOM_HOST: accessproxy.webpod13-cph3.one.com
           ONECOM_USER: sailboatadventure.dk
           ONECOM_PATH: /customers/2/a/d/sailboatadventure.dk/httpd.www/
+          RSYNC_RSH: ssh -4
         run: |
           set -euxo pipefail
           echo "Deploying to ${ONECOM_USER}@${ONECOM_HOST}:${ONECOM_PATH}"
