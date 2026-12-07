@@ -80,7 +80,7 @@ Blue Heaven er både sejlbåd og hjem under rejsen. Alle ombord forventes derfor
 
 # 8\. Økonomi
 
-**Gastebidrag:** 250 kr. pr. døgn
+**Gastebidrag:** Der betales et Crew Contribution, som afhænger af, hvilket togt der er tale om.
 
 **Betalingsbetingelser:**
 

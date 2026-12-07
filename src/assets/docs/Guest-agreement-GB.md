@@ -80,7 +80,7 @@ Blue Heaven is both a sailing yacht and a home during the voyage. Everyone onboa
 
 # 8\. Finances
 
-**Crew contribution:** DKK 250 per day
+**Crew contribution:** A crew contribution is paid, and the amount depends on which passage you join.
 
 **Payment terms:**
 
