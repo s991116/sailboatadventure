@@ -18,6 +18,7 @@ import {
 type Props = { locale?: Locale };
 const locale = resolveLocale((Astro.props as Props).locale, Astro.url.pathname);
 const stageOptions = getOpenGuestTrips(locale).map((trip) => trip.formOption);
+const aboardAnchor = locale === 'da' ? 'vil-du-ombord' : 'want-to-come-aboard';
 const formLabels = {
 	name: t(locale, ui.form.name),
 	email: t(locale, ui.form.email),
@@ -134,10 +135,10 @@ const formLabels = {
 		</div>
 	</section>
 
-	<section id="contact" class="join-aboard mt-16 sm:mt-20" aria-labelledby="want-to-come-aboard">
+	<section id="contact" class="join-aboard mt-16 sm:mt-20" aria-labelledby={aboardAnchor}>
 		<div class="grid gap-10 lg:grid-cols-[1fr_1.1fr] lg:gap-12">
 			<div>
-				<h2 id="want-to-come-aboard" class="section-title"><span id="vil-du-ombord"></span>{t(locale, joinOurJourneyContact.title)}</h2>
+				<h2 id={aboardAnchor} class="section-title join-aboard__title">{t(locale, joinOurJourneyContact.title)}</h2>
 				<div class="accent-rule mt-6"></div>
 				<p class="lede">{t(locale, joinOurJourneyContact.intro)}</p>
 			</div>
@@ -172,18 +173,7 @@ const formLabels = {
 	}
 
 	.join-aboard,
-	#want-to-come-aboard,
-	#vil-du-ombord {
+	.join-aboard__title {
 		scroll-margin-top: 5.5rem;
-	}
-
-	#want-to-come-aboard {
-		position: relative;
-	}
-
-	#vil-du-ombord {
-		position: absolute;
-		top: 0;
-		left: 0;
 	}
 </style>

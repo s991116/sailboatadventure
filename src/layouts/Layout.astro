@@ -67,9 +67,15 @@ const enUrl = new URL(localePath('en', pathname), alternateBase).href;
 					return value;
 				}
 
+				function aboardHash(hash, lang) {
+					if (hash === '#vil-du-ombord' && lang !== 'da') return '#want-to-come-aboard';
+					if (hash === '#want-to-come-aboard' && lang === 'da') return '#vil-du-ombord';
+					return hash;
+				}
+
 				function targetFor(lang, path) {
 					var bare = barePath(path);
-					var suffix = location.search + location.hash;
+					var suffix = location.search + aboardHash(location.hash, lang);
 					if (lang === 'da') return (bare === '/' ? '/da/' : '/da' + bare) + suffix;
 					return bare + suffix;
 				}
@@ -86,6 +92,11 @@ const enUrl = new URL(localePath('en', pathname), alternateBase).href;
 				function apply(lang) {
 					var path = location.pathname || '/';
 					if (!needsMove(lang, path)) {
+						var hash = aboardHash(location.hash, lang);
+						if (hash !== location.hash) {
+							location.replace(path + location.search + hash);
+							return;
+						}
 						showPage();
 						return;
 					}
@@ -98,7 +109,12 @@ const enUrl = new URL(localePath('en', pathname), alternateBase).href;
 					var link = node.closest('[data-set-lang]');
 					if (!link) return;
 					var lang = link.getAttribute('data-set-lang');
-					if (lang === 'da' || lang === 'en') setCookie(lang, true);
+					if (lang !== 'da' && lang !== 'en') return;
+					setCookie(lang, true);
+					if (link.tagName !== 'A') return;
+					var href = link.getAttribute('href') || '';
+					var base = href.split('#')[0];
+					link.setAttribute('href', base + aboardHash(location.hash, lang));
 				});
 
 				var chosen = cookieLang();
