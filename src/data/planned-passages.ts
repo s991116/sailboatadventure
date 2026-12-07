@@ -88,7 +88,7 @@ export const formatGuestDateRange = (startDate: string, endDate: string, locale:
 };
 
 export const joinOurJourneyContactHref = (locale: Locale) =>
-	`${locale === 'da' ? '/da' : ''}/join-our-journey/#contact`;
+	`${locale === 'da' ? '/da' : ''}/join-our-journey/#${locale === 'da' ? 'vil-du-ombord' : 'want-to-come-aboard'}`;
 
 export type OpenGuestTrip = {
 	tripId: string;

@@ -134,10 +134,10 @@ const formLabels = {
 		</div>
 	</section>
 
-	<section id="contact" class="mt-16 sm:mt-20" aria-labelledby="join-our-journey-contact-title">
+	<section id="contact" class="join-aboard mt-16 sm:mt-20" aria-labelledby="want-to-come-aboard">
 		<div class="grid gap-10 lg:grid-cols-[1fr_1.1fr] lg:gap-12">
 			<div>
-				<h2 id="join-our-journey-contact-title" class="section-title">{t(locale, joinOurJourneyContact.title)}</h2>
+				<h2 id="want-to-come-aboard" class="section-title"><span id="vil-du-ombord"></span>{t(locale, joinOurJourneyContact.title)}</h2>
 				<div class="accent-rule mt-6"></div>
 				<p class="lede">{t(locale, joinOurJourneyContact.intro)}</p>
 			</div>
@@ -169,5 +169,21 @@ const formLabels = {
 			margin-top: -4rem;
 			margin-bottom: 2.5rem;
 		}
+	}
+
+	.join-aboard,
+	#want-to-come-aboard,
+	#vil-du-ombord {
+		scroll-margin-top: 5.5rem;
+	}
+
+	#want-to-come-aboard {
+		position: relative;
+	}
+
+	#vil-du-ombord {
+		position: absolute;
+		top: 0;
+		left: 0;
 	}
 </style>
