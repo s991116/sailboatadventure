@@ -122,8 +122,8 @@ export const ui = {
 				'After I met Louise, I became really fond of sailing. In 2023 I crossed the Atlantic as crew, to find out what it would be like before we invested all our time in long-distance sailing.',
 			),
 			tx(
-				'Jeg er trænet som softwareingeniør og elsker tekniske projekter, og både er fulde af gør-det-selv-problemer — mange af dem dejligt nørdede.',
-				'I’m a trained software engineer and I love technical projects, and boats are full of do-it-yourself problems — many of them delightfully nerdy.',
+				'Jeg er uddannet softwareingeniør og elsker tekniske projekter, og både er fulde af gør-det-selv-problemer — mange af dem dejligt nørdede.',
+				'I have a background as a software engineer and I love technical projects, and boats are full of do-it-yourself problems — many of them delightfully nerdy.',
 			),
 		],
 		louiseAlt: tx(
