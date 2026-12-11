@@ -98,12 +98,20 @@ export const ui = {
 				'I 2023 begyndte vi at kigge på langtur, og solgte derfor vores første sejlbåd, for at købe noget der var mere egnet til langtur. Vi har siden gjort os selv og båden klar til langtur.',
 				'In 2023 we started looking at a long voyage, and so we sold our first sailboat to buy one better suited to it. Since then we have been getting ourselves and the boat ready.',
 			),
+			tx(
+				'For os er det vigtigt, at vi begge kan sejle båden: sætte og trimme sejl og styre den, både på havet og i havn. Når vi sejler, skiftes vi til at være skipper, og vi er tydelige om, hvem der er det. Ender vi i en kritisk eller farlig situation, er det Philip, der er skipper. Det er heldigvis ikke en situation, vi har været i.',
+				'It matters to us that we can both sail the boat: set and trim the sails, and handle her, both at sea and in harbour. When we are sailing, we take turns as skipper, and we are clear about who that is. If we end up in a critical or dangerous situation, Philip is skipper. Fortunately, that is not a situation we have been in.',
+			),
 		],
 		philipAlt: tx('Philip med stribet hue ombord.', 'Philip in a striped beanie, onboard.'),
 		philip: [
 			tx(
 				'Jeg er draget af langturen for oplevelserne og udfordringerne. For mig er eventyr det ukendte: man kan forberede sig meget, men ikke på alt.',
 				'I’m drawn to long-distance sailing for the experiences and the challenges. To me, adventure means the unknown: you can prepare a lot, but you can’t prepare for everything.',
+			),
+			tx(
+				'Jeg har hovedansvaret for sikkerheden og for, at motor og udstyret virker.',
+				'I am responsible for safety, and for keeping the engine and the equipment working.',
 			),
 			tx(
 				'En sjov detalje: jeg var bange for at sejle som barn. Jeg prøvede endda en optimistjolle en gang — min "karriere" varede omkring 30 minutter.',
@@ -114,12 +122,8 @@ export const ui = {
 				'After I met Louise, I became really fond of sailing. In 2023 I crossed the Atlantic as crew, to find out what it would be like before we invested all our time in long-distance sailing.',
 			),
 			tx(
-				'Jeg er uddannet softwareingeniør og elsker tekniske projekter, og både er fulde af gør-det-selv-problemer — mange af dem dejligt nørdede.',
-				'I trained as a software engineer and I love technical projects, and boats are full of do-it-yourself problems — many of them delightfully nerdy.',
-			),
-			tx(
-				'Som skipper på båden har jeg hovedansvaret for sikkerheden og for, at motor og udstyret virker.',
-				'As skipper on the boat, I am responsible for safety, and for keeping the engine and the equipment working.',
+				'Jeg er trænet som softwareingeniør og elsker tekniske projekter, og både er fulde af gør-det-selv-problemer — mange af dem dejligt nørdede.',
+				'I’m a trained software engineer and I love technical projects, and boats are full of do-it-yourself problems — many of them delightfully nerdy.',
 			),
 		],
 		louiseAlt: tx(
@@ -146,6 +150,14 @@ export const ui = {
 			tx(
 				'Vi har valgt en klassisk turbåd, som har en størrelse der passer til os. Vi har plads til at have gaster med, og har et rimeligt stort cockpit for en båd på 39 fod.',
 				'We chose a classic cruising boat, in a size that suits us. There is room to bring crew, and the cockpit is fairly large for a 39-foot boat.',
+			),
+			tx(
+				'Udover dinghyen har vi en oppustelig kajak til to, håndliner til at fiske med, kameraer og en drone til at optage eventyret, og dykkerudstyr til at opleve livet under havoverfladen.',
+				'Besides the dinghy we have an inflatable two-person kayak, handlines for fishing, cameras and a drone to record the adventure, and diving gear to experience life below the surface.',
+			),
+			tx(
+				'For at kunne leve ombord, og ikke kun overleve, har vi solceller, lithiumbatterier og en inverter, så det er lidt lettere at koge vand. Vi har varmt vand, dog kun når motoren har kørt, og en watermaker til at lave ferskvand. Det kræver strøm, og den mængde vi kan lave med solcellerne er begrænset, så vi skal være påpasselige med ikke at bruge for meget.',
+				'To live on board, and not only survive, we have solar panels, lithium batteries and an inverter, so boiling water is a little easier. We have hot water, though only after the engine has been running, and a watermaker to make fresh water. It needs power, and the amount we can generate from the solar panels is limited, so we have to be careful not to use too much.',
 			),
 		],
 		contactTitle: tx('Kontakt os', 'Contact Us'),

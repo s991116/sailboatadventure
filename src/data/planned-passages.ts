@@ -202,12 +202,6 @@ export const plannedPassages: PlannedPassage[] = [
 		fromCoordinates: [-15.415, 28.1],
 		toCoordinates: [-59.611, 13.098],
 		color: '#2a7ad1',
-		guestSignup: {
-			status: 'open',
-			tripId: 'gran-canaria-barbados',
-			label: tx('Gran Canaria → Barbados', 'Gran Canaria → Barbados'),
-			startDate: '2027-11-06',
-			endDate: '2027-12-12',
-		},
+		guestSignup: { status: 'fully-booked' },
 	},
 ];
