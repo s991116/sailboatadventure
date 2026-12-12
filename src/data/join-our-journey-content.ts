@@ -161,4 +161,8 @@ export const joinOurJourneyContact = {
 		'Skriv til os med dit navn, din e-mail, det togt du helst vil med på, og en kort note om dig selv. Din besked bliver leveret privat til vores indbakke — vi viser ikke en e-mailadresse eller et telefonnummer på siden.',
 		'Write to us with your name, email, preferred passage, and a short note about yourself. Your message is delivered privately to our inbox — we do not publish an email address or phone number on this page.',
 	),
+	closedIntro: tx(
+		'Der kan desværre ikke ansøges lige nu, men har du lyst til at kontakte os, er du velkommen til at skrive. Din besked bliver leveret privat til vores indbakke — vi viser ikke en e-mailadresse eller et telefonnummer på siden.',
+		'Unfortunately it is not possible to apply right now, but if you would like to contact us, you are welcome to write. Your message is delivered privately to our inbox — we do not publish an email address or phone number on this site.',
+	),
 };

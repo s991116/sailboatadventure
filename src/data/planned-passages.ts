@@ -1,6 +1,6 @@
 /** Shared planned passages — used by Planned Route and Join Our Journey. */
 
-import { t, tx, type Locale, type Text } from '../i18n/locale';
+import { t, type Locale, type Text } from '../i18n/locale';
 
 /** GeoJSON order: [longitude, latitude] */
 export type PassageCoordinate = [number, number];
@@ -28,6 +28,10 @@ export type GuestSignup =
 	| {
 			/** Fully booked, or a stretch where we are not sailing with guests. */
 			status: 'fully-booked';
+	  }
+	| {
+			/** Interviews are underway, so new applications are not accepted. */
+			status: 'applications-closed';
 	  };
 
 export type PlannedPassage = {
@@ -168,13 +172,7 @@ export const plannedPassages: PlannedPassage[] = [
 		toCoordinates: [-25.676, 37.741],
 		via: [{ name: 'Isles of Scilly', coordinates: [-6.313, 49.914] }],
 		color: '#7a3ad1',
-		guestSignup: {
-			status: 'open',
-			tripId: 'dublin-azores',
-			label: tx('Dublin → Azorerne', 'Dublin → The Azores'),
-			startDate: '2027-07-17',
-			endDate: '2027-09-04',
-		},
+		guestSignup: { status: 'applications-closed' },
 	},
 	{
 		number: 5,
@@ -185,13 +183,7 @@ export const plannedPassages: PlannedPassage[] = [
 		fromCoordinates: [-25.676, 37.741],
 		toCoordinates: [-15.415, 28.1],
 		color: '#d17a2a',
-		guestSignup: {
-			status: 'open',
-			tripId: 'azores-gran-canaria',
-			label: tx('Azorerne → Gran Canaria', 'The Azores → Gran Canaria'),
-			startDate: '2027-09-18',
-			endDate: '2027-10-16',
-		},
+		guestSignup: { status: 'fully-booked' },
 	},
 	{
 		number: 6,

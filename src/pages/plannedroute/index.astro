@@ -19,17 +19,27 @@ const sortedLegs = legs.sort((a, b) => a.data.legNumber - b.data.legNumber);
 
 const legPanels = sortedLegs.map((leg) => ({ leg }));
 
+const guestStatusLabel = (status: 'open' | 'fully-booked' | 'applications-closed') => {
+	if (status === 'open') return t(locale, ui.route.openToJoin);
+	if (status === 'applications-closed') return t(locale, ui.route.applicationsClosed);
+	return t(locale, ui.route.fullyBooked);
+};
+
 const guestBySlug = Object.fromEntries(
-	journeyLegs.map((leg) => [
-		leg.slug,
-		leg.guestSignup.status === 'open'
-			? {
+	journeyLegs.map((leg) => {
+		const signup = leg.guestSignup;
+		if (signup.status === 'open') {
+			return [
+				leg.slug,
+				{
 					status: 'open' as const,
-					dateRange: formatGuestDateRange(leg.guestSignup.startDate, leg.guestSignup.endDate, locale),
+					dateRange: formatGuestDateRange(signup.startDate, signup.endDate, locale),
 					href: contactHref,
-				}
-			: { status: 'fully-booked' as const },
-	]),
+				},
+			];
+		}
+		return [leg.slug, { status: signup.status }];
+	}),
 );
 
 const periodBySlug = Object.fromEntries(
@@ -115,7 +125,7 @@ const mobilePassages = journeyLegs.map((leg) => {
 									{passage.period ? <span>{passage.period}</span> : null}
 									<span class="journey-passage-list__sep" aria-hidden="true"></span>
 									<span>
-										{passage.guest?.status === 'open' ? t(locale, ui.route.openToJoin) : t(locale, ui.route.fullyBooked)}
+										{passage.guest ? guestStatusLabel(passage.guest.status) : t(locale, ui.route.fullyBooked)}
 									</span>
 								</span>
 							</span>
@@ -158,7 +168,7 @@ const mobilePassages = journeyLegs.map((leg) => {
 														<span aria-hidden="true">→</span>
 													</a>
 												) : (
-													t(locale, ui.route.fullyBooked)
+													guestStatusLabel(guest.status)
 												)}
 											</dd>
 										</div>

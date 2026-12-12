@@ -207,6 +207,7 @@ export const ui = {
 		passagesLabel: tx('Planlagte togter', 'Planned passages'),
 		openToJoin: tx('Ledige pladser', 'Open to join'),
 		fullyBooked: tx('Fuldt booket', 'Fully booked'),
+		applicationsClosed: tx('Ansøgning lukket', 'Applications Closed'),
 		joinCta: tx('Vil du sejle med på et eller flere togter i 2027?', 'Want to join us for one or more passages in 2027?'),
 		joinLink: tx('Sejl med os', 'Join our journey'),
 		guestCrew: tx('Gaste', 'Crew'),

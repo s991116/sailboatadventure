@@ -18,6 +18,7 @@ import {
 type Props = { locale?: Locale };
 const locale = resolveLocale((Astro.props as Props).locale, Astro.url.pathname);
 const stageOptions = getOpenGuestTrips(locale).map((trip) => trip.formOption);
+const acceptingGuests = stageOptions.length > 0;
 const aboardAnchor = locale === 'da' ? 'vil-du-ombord' : 'want-to-come-aboard';
 const formLabels = {
 	name: t(locale, ui.form.name),
@@ -140,17 +141,29 @@ const formLabels = {
 			<div>
 				<h2 id={aboardAnchor} class="section-title join-aboard__title">{t(locale, joinOurJourneyContact.title)}</h2>
 				<div class="accent-rule mt-6"></div>
-				<p class="lede">{t(locale, joinOurJourneyContact.intro)}</p>
+				<p class="lede">
+					{t(locale, acceptingGuests ? joinOurJourneyContact.intro : joinOurJourneyContact.closedIntro)}
+				</p>
 			</div>
 
-			<ContactForm
-				formId="join-our-journey"
-				subject={t(locale, ui.join.subject)}
-				stageOptions={stageOptions}
-				stageLabel={t(locale, ui.form.stageLabel)}
-				stagePlaceholder={t(locale, ui.form.stagePlaceholder)}
-				labels={formLabels}
-			/>
+			{
+				acceptingGuests ? (
+					<ContactForm
+						formId="join-our-journey"
+						subject={t(locale, ui.join.subject)}
+						stageOptions={stageOptions}
+						stageLabel={t(locale, ui.form.stageLabel)}
+						stagePlaceholder={t(locale, ui.form.stagePlaceholder)}
+						labels={formLabels}
+					/>
+				) : (
+					<ContactForm
+						formId="join-our-journey"
+						subject={t(locale, ui.contact.subject)}
+						labels={formLabels}
+					/>
+				)
+			}
 		</div>
 	</section>
 </Layout>
