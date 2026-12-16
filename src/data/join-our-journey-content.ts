@@ -133,6 +133,27 @@ export const joinOurJourneyWho = {
 			},
 		],
 	},
+	packingList: {
+		label: tx('Pakkeliste', 'Packing list'),
+		intro: tx(
+			'Læs pakkelisten, så du ved, hvad du skal have med ombord.',
+			'Read the packing list so you know what to bring onboard.',
+		),
+		downloads: [
+			{
+				href: '/docs/Packing-list-DK.pdf',
+				label: tx('Dansk', 'Danish'),
+				flag: 'dk' as const,
+				ariaLabel: tx('Hent pakkelisten på dansk (PDF)', 'Download the packing list in Danish (PDF)'),
+			},
+			{
+				href: '/docs/Packing-list-GB.pdf',
+				label: tx('Engelsk', 'English'),
+				flag: 'gb' as const,
+				ariaLabel: tx('Hent pakkelisten på engelsk (PDF)', 'Download the packing list in English (PDF)'),
+			},
+		],
+	},
 };
 
 export const joinOurJourneyBenefits = {
