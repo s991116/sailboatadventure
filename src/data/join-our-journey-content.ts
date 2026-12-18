@@ -3,11 +3,6 @@ import { tx, type Text } from '../i18n/locale';
 
 import heroPhoto from '../assets/photos/join-our-journey/louise-philip-egypten.jpg';
 
-export type JoinOurJourneyListItem = {
-	title: Text;
-	description: Text;
-};
-
 export type JoinOurJourneyImages = {
 	hero: ImageMetadata;
 };
@@ -156,34 +151,19 @@ export const joinOurJourneyWho = {
 	},
 };
 
-export const joinOurJourneyBenefits = {
-	title: tx('Det venter ombord', 'What awaits you onboard'),
-	items: [
-		{
-			title: tx('Åbent hav, stjerner og solopgange', 'Open ocean, stars and sunrises'),
-			description: tx(
-				'Nattevagter, navigation og sejlads i skiftende vejr — fra skærgård til havsejlads.',
-				'Night watches, navigation, and sailing in changing weather — from archipelago to ocean passage.',
-			),
-		},
-		{
-			title: tx('Særlige destinationer', 'Unique destinations'),
-			description: tx(
-				'Skotske landskaber, irske kyster, Azorerne og Gran Canaria — før Caribien venter.',
-				'Scottish landscapes, Irish coasts, the Azores, and Gran Canaria — before the Caribbean waits.',
-			),
-		},
-	] satisfies JoinOurJourneyListItem[],
-};
+export const joinOurJourneyOverview = tx(
+	'Læs hvordan vi sejler sammen, vores gasteaftale, sikkerhed ombord, pakkelisten samt hvordan du kontakter os, hvis du vil med på et togt.',
+	'Read how we sail together, our crew agreement, safety onboard, the packing list, and how to contact us if you want to join a passage.',
+);
 
 export const joinOurJourneyContact = {
 	title: tx('Vil du ombord?', 'Want to come aboard?'),
 	intro: tx(
-		'Skriv til os med dit navn, din e-mail, det togt du helst vil med på, og en kort note om dig selv. Din besked bliver leveret privat til vores indbakke — vi viser ikke en e-mailadresse eller et telefonnummer på siden.',
-		'Write to us with your name, email, preferred passage, and a short note about yourself. Your message is delivered privately to our inbox — we do not publish an email address or phone number on this page.',
+		'Skriv til os med dit navn, din e-mail, det togt du helst vil med på, og en kort note om dig selv. Din besked bliver leveret privat til vores indbakke — vi hverken viser eller videregiver e-mailadresser eller telefonnumre.',
+		'Write to us with your name, email, preferred passage, and a short note about yourself. Your message is delivered privately to our inbox — we do not show or share email addresses or phone numbers.',
 	),
 	closedIntro: tx(
-		'Der kan desværre ikke ansøges lige nu, men har du lyst til at kontakte os, er du velkommen til at skrive. Din besked bliver leveret privat til vores indbakke — vi viser ikke en e-mailadresse eller et telefonnummer på siden.',
-		'Unfortunately it is not possible to apply right now, but if you would like to contact us, you are welcome to write. Your message is delivered privately to our inbox — we do not publish an email address or phone number on this site.',
+		'Der kan desværre ikke ansøges lige nu, men har du lyst til at kontakte os, er du velkommen til at skrive. Din besked bliver leveret privat til vores indbakke — vi hverken viser eller videregiver e-mailadresser eller telefonnumre.',
+		'Unfortunately it is not possible to apply right now, but if you would like to contact us, you are welcome to write. Your message is delivered privately to our inbox — we do not show or share email addresses or phone numbers.',
 	),
 };

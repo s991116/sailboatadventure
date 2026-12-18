@@ -47,7 +47,7 @@ export const ui = {
 		viewChannel: tx('Se kanalen', 'View channel'),
 		videosError: tx('Videoerne kunne ikke hentes.', 'Failed to load YouTube videos.'),
 		carousel: tx('karrusel', 'carousel'),
-		preparingTitle: tx('Vi forbereder eventyret', 'Preparing for our adventure'),
+		preparingTitle: tx('Forberedelser', 'Preparations'),
 		preparing: tx(
 			'Vi bygger eventyret op gennem arbejdet på båden og gør Blue Heaven klar til togterne forude.',
 			'We are building the adventure from the work on the boat, getting Blue Heaven ready for the passages ahead.',
@@ -162,8 +162,8 @@ export const ui = {
 		],
 		contactTitle: tx('Kontakt os', 'Contact Us'),
 		contactBody: tx(
-			'Skriv til os i formularen nedenfor. Din besked bliver leveret privat til vores indbakke. Vi viser ikke en e-mailadresse eller et telefonnummer på siden.',
-			'Write to us with the form below. Your message is delivered privately to our inbox. We do not publish an email address or phone number on this site.',
+			'Skriv til os i formularen nedenfor. Din besked bliver leveret privat til vores indbakke. Vi hverken viser eller videregiver e-mailadresser eller telefonnumre.',
+			'Write to us with the form below. Your message is delivered privately to our inbox. We do not show or share email addresses or phone numbers.',
 		),
 		contactSubject: tx('Kontakt — Sailboat Adventure', 'Contact us — Sailboat Adventure'),
 	},
@@ -171,8 +171,8 @@ export const ui = {
 		title: tx('Kontakt os', 'Contact us'),
 		documentTitle: tx('Kontakt os — Sailboat Adventure', 'Contact us — Sailboat Adventure'),
 		body: tx(
-			'Skriv til os i formularen nedenfor. Din besked bliver leveret privat til vores indbakke — vi viser ikke en e-mailadresse eller et telefonnummer på siden.',
-			'Write to us with the form below. Your message is delivered privately to our inbox — we do not publish an email address or phone number on this site.',
+			'Skriv til os i formularen nedenfor. Din besked bliver leveret privat til vores indbakke — vi hverken viser eller videregiver e-mailadresser eller telefonnumre.',
+			'Write to us with the form below. Your message is delivered privately to our inbox — we do not show or share email addresses or phone numbers.',
 		),
 		subject: tx('Kontakt — Sailboat Adventure', 'Contact us — Sailboat Adventure'),
 	},
@@ -199,8 +199,8 @@ export const ui = {
 			'Click a route on the map to zoom in and read more about the passages, from Denmark to the Caribbean.',
 		),
 		listHint: tx(
-			'Vælg et togt nedenfor for at læse mere, fra Danmark til Caribien.',
-			'Choose a passage below to read more, from Denmark to the Caribbean.',
+			'Her er ruten. Længere nede kan du se de enkelte togter.',
+			'Here is the route. Further down you can see the individual passages.',
 		),
 		fullRoute: tx('← Hele ruten', '← Full route'),
 		mapFullRoute: tx('Hele ruten', 'Full route'),
@@ -222,8 +222,6 @@ export const ui = {
 		),
 	},
 	join: {
-		routes: tx('Læs mere om ruterne og togterne', 'Read more about the routes and passages'),
-		here: tx('her', 'here'),
 		subject: tx('Forespørgsel om at sejle med — Sailboat Adventure', 'Join Our Journey enquiry — Sailboat Adventure'),
 	},
 	tips: {

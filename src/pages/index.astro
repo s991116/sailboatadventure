@@ -71,8 +71,9 @@ const locale = resolveLocale((Astro.props as Props).locale, Astro.url.pathname);
 				position="50% calc(30% - 20px)"
 				plain
 				sizes="100vw"
+				class="home-banner-photo"
 			/>
-			<h2 class="home-photo-title home-photo-title--dark display-title">{t(locale, ui.home.preparingTitle)}</h2>
+			<h2 class="home-photo-title home-photo-title--light display-title">{t(locale, ui.home.preparingTitle)}</h2>
 		</div>
 		<div class="accent-rule mt-6"></div>
 		<p class="lede">{t(locale, ui.home.preparing)}</p>

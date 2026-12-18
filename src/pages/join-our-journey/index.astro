@@ -4,11 +4,11 @@ import OptimizedPhoto from '../../components/OptimizedPhoto.astro';
 import ContactForm from '../../components/ContactForm.astro';
 import FlagIcon from '../../components/FlagIcon.astro';
 import { getOpenGuestTrips } from '../../data/planned-passages';
-import { localePath, resolveLocale, t, type Locale } from '../../i18n/locale';
+import { resolveLocale, t, type Locale } from '../../i18n/locale';
 import { ui } from '../../i18n/messages';
 import {
-	joinOurJourneyBenefits,
 	joinOurJourneyContact,
+	joinOurJourneyOverview,
 	joinOurJourneyHero,
 	joinOurJourneyImages,
 	joinOurJourneyMeta,
@@ -48,26 +48,8 @@ const formLabels = {
 	</section>
 	<div class="accent-rule mt-6"></div>
 
-	<section class="mt-16 sm:mt-20" aria-labelledby="join-our-journey-benefits-title">
-		<h2 id="join-our-journey-benefits-title" class="section-title">{t(locale, joinOurJourneyBenefits.title)}</h2>
-		<div class="accent-rule mt-6"></div>
-
-		<div class="mt-10 grid grid-cols-1 gap-8 sm:grid-cols-2 sm:gap-10">
-			{joinOurJourneyBenefits.items.map((item) => (
-				<article>
-					<h3 class="subheading">{t(locale, item.title)}</h3>
-					<p class="body mt-3">{t(locale, item.description)}</p>
-				</article>
-			))}
-		</div>
-
-		<p class="lede mt-8">
-			{t(locale, ui.join.routes)}
-			<a href={localePath(locale, '/plannedroute/')} class="text-link">
-				{t(locale, ui.join.here)}
-				<span aria-hidden="true">→</span>
-			</a>
-		</p>
+	<section class="mt-16 sm:mt-20">
+		<p class="lede">{t(locale, joinOurJourneyOverview)}</p>
 	</section>
 
 	<section class="mt-16 sm:mt-20" aria-labelledby="join-our-journey-who-title">

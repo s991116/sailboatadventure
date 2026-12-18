@@ -159,10 +159,16 @@ const mapConfig = JSON.stringify({
 			);
 		};
 
+		const isMobileOverview = () =>
+			window.matchMedia('(max-width: 48rem) and (orientation: portrait)').matches;
+
 		const fitAllLegs = (animate = true) => {
 			const allCoords = legs.flatMap((leg) => leg.route);
 			const lngs = allCoords.map((coord) => coord[0]);
 			const lats = allCoords.map((coord) => coord[1]);
+			const padding = isMobileOverview()
+				? { top: 24, right: 24, bottom: 96, left: 24 }
+				: { top: 40, right: 40, bottom: 40, left: 40 };
 
 			map.fitBounds(
 				[
@@ -170,7 +176,7 @@ const mapConfig = JSON.stringify({
 					[Math.max(...lngs), Math.max(...lats)],
 				],
 				{
-					padding: { top: 40, right: 40, bottom: 40, left: 40 },
+					padding,
 					duration: animate ? 900 : 0,
 				},
 			);
@@ -395,6 +401,13 @@ const mapConfig = JSON.stringify({
 	.journey-map.is-compact {
 		/* 60% of the default 16/9 height */
 		aspect-ratio: 16 / 5.4;
+	}
+
+	@media (max-width: 48rem) and (orientation: portrait) {
+		.journey-map {
+			pointer-events: none;
+			aspect-ratio: 5 / 4;
+		}
 	}
 
 	.journey-map__overlays {

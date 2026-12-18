@@ -71,6 +71,12 @@ const resolvedZoom = zoom ?? resolvedPreset.zoom;
 		aspect-ratio: var(--photo-aspect);
 	}
 
+	@media (max-width: 639px) {
+		.home-banner-photo {
+			aspect-ratio: 5 / 2;
+		}
+	}
+
 	.optimized-photo :global(picture),
 	.optimized-photo :global(img) {
 		height: 100%;
