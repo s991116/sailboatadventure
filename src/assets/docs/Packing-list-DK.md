@@ -8,6 +8,15 @@ Det er vigtigt at pakke praktisk, da der er begrænset plads ombord. Her er de v
 - Medbring hellere flere tynde lag end få meget varme beklædningsgenstande.
 - Beskyt elektronik og værdigenstande mod vand og salt.
 
+## **0. Inden afrejse**
+
+Inden afrejse er der nogle praktiske ting, du skal sørge for at have styr på:
+
+- Pas: Kontrollér, at dit pas er gyldigt i hele rejseperioden og opfylder eventuelle krav til resterende gyldighed efter indrejse.
+- Visum og indrejsekrav: Undersøg, om dit pas eller statsborgerskab medfører krav om visum, indrejsetilladelse eller andre dokumenter på de destinationer, vi besøger.
+- Vaccinationer: Det anbefales generelt at være vaccineret mod stivkrampe. Ved rejser til Cape Verde anbefales desuden vaccination mod Hepatitis A.
+- Rejseforsikring: Sørg for at have en gyldig rejseforsikring, der dækker sejlads offshore og eventuel hjemtransport fra udlandet.
+
 ## **1. Bagage og opbevaring**
 
 - **Blød sportstaske eller duffelbag** – gerne en stor model, der kan foldes sammen. Undgå hårde kufferter, da de optager for meget plads.
@@ -88,6 +97,7 @@ Vi har pandelampe med rødt lys til brug om natten, så vi undgår at ødelægge
 Vi har sejlerhandsker til rådighed til håndtering af tovværk og andet arbejde på dækket.
 
 ### **Eget udstyr**
+
 Hvis du foretrækker at bruge dit eget udstyr, er du naturligvis velkommen til at medbringe det. En eventuel egen redningsvest skal dog være egnet til offshore-sejlads, have tilstrækkelig opdrift, være serviceret og have mulighed for fastgørelse af sikkerhedsline.
 
 # **Beklædning til de enkelte togter**

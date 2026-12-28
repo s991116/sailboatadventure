@@ -8,6 +8,15 @@ It is important to pack practically, as there is limited space onboard. Here are
 - Bring several thin layers rather than a few very warm garments.
 - Protect electronics and valuables from water and salt.
 
+## **0. Before departure**
+
+Before departure there are some practical things you should make sure are in order:
+
+- Passport: Check that your passport is valid for the whole trip and meets any requirements for remaining validity after entry.
+- Visa and entry requirements: Check whether your passport or citizenship means you need a visa, entry permit or other documents for the destinations we visit.
+- Vaccinations: It is generally recommended to be vaccinated against tetanus. For trips to Cape Verde, vaccination against Hepatitis A is also recommended.
+- Travel insurance: Make sure you have valid travel insurance that covers offshore sailing and any repatriation from abroad.
+
 ## **1. Luggage and storage**
 
 - **Soft sports bag or duffel bag** – preferably a large one that can be folded up. Avoid hard suitcases, as they take up too much space.
